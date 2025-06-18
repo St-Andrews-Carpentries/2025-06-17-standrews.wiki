@@ -61,3 +61,14 @@ Welcome to the 2025-06-17-standrews wiki!
 - good introduction to GitHub and Git (local)
 
 ### Pink notes
+
+- the bit about editing online, after sharing, and synchronising versions need more exercises and slower attempts
+- more time to complete the demo tasks as it was a great practice and we understood how to complete it but would've liked an extra minute or two
+- sometimes (especially towards the end) explanation was going way too quick; it was also quite hard to hear with all the conversation noise (although I understand it's inevitable)
+- A bit confused on how git push/git pull work; difference between git pull and git  remote add; met problem for Chinese characters appearance (maybe better if I change it to English); how to deal with merged part
+- some time to play around with what we have learned would be great
+- was very fast for me, even with GitHub and command experience
+- the last collaborator bit was rushed but still clear enough
+- still a bit confused aboiut the hiding/ignore function
+- everything is good!
+
