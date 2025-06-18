@@ -46,6 +46,18 @@ Welcome to the 2025-06-17-standrews wiki!
 
 ## Git lesson (Olexandr)
 
-### Green notes
+### Green notes (most excited to learn)
+
+- structure and speed of content was great; would recommend this course to others
+- good to get my confusion about git collaboration sorted (when the same file is being edited by two people)
+- resolving the conflicting edit in the same file remotely that was very cool!
+- Breakdowns of the exact purpose & use of Git & GitHub - I can finally start using this!
+- really helpful learning how to colab with other users and the examples were really helpful
+- how ro merge and commit changes between collaborators; setting up SSH
+- so glad to finally learn how to do this properly
+- reinforcement of repetition was good
+- Terminal can be linked to GitHub & work collaborat...
+- Merged part can be solved, clearly shown on terminal
+- good introduction to GitHub and Git (local)
 
 ### Pink notes
