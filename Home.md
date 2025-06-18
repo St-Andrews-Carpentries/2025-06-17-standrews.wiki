@@ -26,6 +26,22 @@ Welcome to the 2025-06-17-standrews wiki!
 
 ### Yellow notes
 
+- differences in using or missing a special symbol e.g. with $ or without $
+- echo and bach (in the code needed for goostats.sh)
+- when to use | and when /
+- nano; bash
+- man
+- after coffee break, the pace picked up and it was not clear if one could follow steps on computer
+- speed towards the latter part of the morning was a bit too fast and struggled to follow
+- nothing specific but sometimes the explanation for each command was a bit too quick (easy to google though so not a big issue anyway)
+- exactly what each command is doing when run
+- more time spent on keyboard shortcuts + a simple master glossary of everything
+- need to get familiar the command
+- the pace was fast; <the rest unclear>
+- more difficult
+- no complaints!
+
+
 # 18 June 2025
 
 ## Git lesson (Olexandr)
