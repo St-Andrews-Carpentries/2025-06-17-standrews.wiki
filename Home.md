@@ -41,7 +41,7 @@ Welcome to the 2025-06-17-standrews wiki!
 - more difficult
 - no complaints!
 
-## Python lesson 1
+## Python lesson 1 (Paddy)
 
 ### 🟦 Blue notes 👍
 
@@ -95,7 +95,7 @@ Welcome to the 2025-06-17-standrews wiki!
 - still a bit confused aboiut the hiding/ignore function
 - everything is good!
 
-## Python lesson 2
+## Python lesson 2 (Paddy)
 
 ### 🟩 Green notes 👍
 
