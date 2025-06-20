@@ -41,6 +41,29 @@ Welcome to the 2025-06-17-standrews wiki!
 - more difficult
 - no complaints!
 
+## Python lesson 1
+
+### 🟦 Blue notes 👍
+
+- Learnt how to load txt using numpy
+- Good introduction of Python basic commands
+- Visualisation
+- Instructors knowledge is encouraging. Speed of explaining was perfect - not slow but not too quick that you can't follow along
+- Explained the steps very well, easy to follow
+- Working with this data seems more applicable to my job so useful to see how to manipulate it in different ways
+- Step-by-step walkthrough
+
+### 🟨 Yellow notes 👎
+
+(Learners were asked not to mention Python setup issues here, as that was a known problem).
+
+- Would be great to see the "raw" data to then visualise where we are pulling the data from
+- The <illegible> and <illegible> of coding in Python
+- Everything was clear :) Looking forward to tomorrow's lesson!
+- I'm still confused about what the command terms mean, but I realise this is all new to me so I expected to struggle with that bit
+- Could expand more on "Good coding practices", or suggestions for it
+- I would be interested in learning Python by defining class, methods, functions etc. before using commands
+- Was a bit more basic than I was expecting. Hoping to cover building software packages tomorrow
 
 # 18 June 2025
 
