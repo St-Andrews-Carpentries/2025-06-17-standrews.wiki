@@ -95,7 +95,7 @@ Welcome to the 2025-06-17-standrews wiki!
 - still a bit confused aboiut the hiding/ignore function
 - everything is good!
 
-## Python lesson 2
+## Python lesson 2
 
 ### 🟩 Green notes 👍
 
