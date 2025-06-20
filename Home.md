@@ -58,7 +58,7 @@ Welcome to the 2025-06-17-standrews wiki!
 (Learners were asked not to mention Python setup issues here, as that was a known problem).
 
 - Would be great to see the "raw" data to then visualise where we are pulling the data from
-- The <illegible> and <illegible> of coding in Python
+- The structure(?) and ways(?) of coding in Python (unclear)
 - Everything was clear :) Looking forward to tomorrow's lesson!
 - I'm still confused about what the command terms mean, but I realise this is all new to me so I expected to struggle with that bit
 - Could expand more on "Good coding practices", or suggestions for it
@@ -95,3 +95,30 @@ Welcome to the 2025-06-17-standrews wiki!
 - still a bit confused aboiut the hiding/ignore function
 - everything is good!
 
+## Python lesson 2
+
+### 🟩 Green notes 👍
+
+- It was great to know how to generate a combined figures from multiple files. Thank you
+- Helpful learning how to format figures
+- Defining functions was excellent. This course helped me to understand where to start.
+- Good variety of introductory concepts
+- I understand the error messages better now and was able to fix some of my mistakes myself
+- Learning how to add help message w/in the function definition. Thanks you!
+- The errors part was helpful
+- I've used R quite a bit before this but I definitely learned a lot in this class! Really great into for Unix/Git/Python - thanks!!
+- Good to walk through Python101(?) systematically!
+- Felt comfortable during entire course. Easy to approach for help and guidance.
+
+### 🟥 Pink notes 👎
+
+- Examples could be more varied (for example whole python block was based on only one research)
+- Making applied examples would be great
+- Yeah the second half of the second class was very rushed and I feel like I don't understand the material that well - but I'm definitely going to go through the rest of the course on my own!
+- Quite a lot of typing
+- Would be great to see some examples of how we could use this in other ways. Maybe admin related
+- It's a bit hard to keep up with how quickly the course goes
+- It would be better if why np.amax(data, axis=0([0] == 0 ... are used for checking
+- Everything was clear :)
+- Sometimes ctrl+c ctrl+v could have been used
+- Writing executable programmes
