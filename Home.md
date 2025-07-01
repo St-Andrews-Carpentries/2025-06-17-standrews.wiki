@@ -76,7 +76,7 @@ Welcome to the 2025-06-17-standrews wiki!
 - resolving the conflicting edit in the same file remotely that was very cool!
 - Breakdowns of the exact purpose & use of Git & GitHub - I can finally start using this!
 - really helpful learning how to colab with other users and the examples were really helpful
-- how ro merge and commit changes between collaborators; setting up SSH
+- how to merge and commit changes between collaborators; setting up SSH
 - so glad to finally learn how to do this properly
 - reinforcement of repetition was good
 - Terminal can be linked to GitHub & work collaborat...
