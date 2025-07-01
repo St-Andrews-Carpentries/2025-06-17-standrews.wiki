@@ -27,7 +27,7 @@ Welcome to the 2025-06-17-standrews wiki!
 ### Yellow notes
 
 - differences in using or missing a special symbol e.g. with $ or without $
-- echo and bach (in the code needed for goostats.sh)
+- echo and bash (in the code needed for goostats.sh)
 - when to use | and when /
 - nano; bash
 - man
